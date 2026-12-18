@@ -10,10 +10,11 @@ auto-synced daily by the [Docs Automation workflow](../.github/workflows/docs-au
 | [thatobabusi.co.za | Snowpiercer Review: The Train Never Stops And Neither Does The Drama](https://thatobabusi.co.za/blog-legacy-single/snowpiercer-review-the-train-never-stops-and-neither-does-the-drama) | `Review` |
 | [thatobabusi.co.za | Apex Review: Charlize Theron Reminds Everyone That Going Into The Wilderness Alone Is Already A Bad Idea](https://thatobabusi.co.za/blog-legacy-single/apex-review-charlize-theron-reminds-everyone-that-going-into-the-wilderness-alone-is-already-a-bad-idea) | `Review` |
 | [thatobabusi.co.za | Designated Survivor Review: The Political Thriller That Asks One Terrifying Question](https://thatobabusi.co.za/blog-legacy-single/designated-survivor-review-the-political-thriller-that-asks-one-terrifying-question) | `Review` |
-| [thatobabusi.co.za | Lord Of The Flies (2026): A New Generation Enters One Of Literature&#039;s Most Uncomfortable Questions](https://thatobabusi.co.za/blog-legacy-single/lord-of-the-flies-2026-a-new-generation-enters-one-of-literatures-most-uncomfortable-questions) | `Blog` |
-| [thatobabusi.co.za | Disclaimer](https://thatobabusi.co.za/blog-legacy-single/disclaimer) | `Blog` |
-| [thatobabusi.co.za | I Used To Write](https://thatobabusi.co.za/blog-legacy-single/i-used-to-write) | `Blog` |
+| [thatobabusi.co.za | Don’t Look Up: The Movie We Weren’t Supposed To Ignore](https://thatobabusi.co.za/blog-legacy-single/dont-look-up-the-movie-we-werent-supposed-to-ignore) | `Review` |
+| [thatobabusi.co.za | The Path Of Vengeance: A Review Of &#039;Zero&#039;](https://thatobabusi.co.za/blog-legacy-single/the-path-of-vengeance-a-review-of-zero) | `Review` |
+| [thatobabusi.co.za | Not My Fault, Still My Problem: Owning Outcomes Beyond Responsibility](https://thatobabusi.co.za/blog-legacy-single/not-my-fault-still-my-problem-owning-outcomes-beyond-responsibility) | `Blog` |
+| [thatobabusi.co.za | Troubleshooting The Unknown: A Developer’s Reality](https://thatobabusi.co.za/blog-legacy-single/troubleshooting-the-unknown-a-developers-reality) | `Dev Life` |
+| [thatobabusi.co.za | Deception By Design: Why “Finesse” Fails The Legal Test](https://thatobabusi.co.za/blog-legacy-single/deception-by-design-why-finesse-fails-the-legal-test) | `Blog` |
+| [thatobabusi.co.za | Distress Signals (2022): A Survival Story That Quietly Hits Harder Than You Expect](https://thatobabusi.co.za/blog-legacy-single/distress-signals-2022-a-survival-story-that-quietly-hits-harder-than-you-expect) | `Blog` |
+| [thatobabusi.co.za | When Goodness Looks Suspicious: What Distrust Reveals About Us](https://thatobabusi.co.za/blog-legacy-single/when-goodness-looks-suspicious-what-distrust-reveals-about-us) | `Blog` |
 | [thatobabusi.co.za | Delivery Run (2025): What Should Have Been A Simple Shift Turns Into A Nightmare](https://thatobabusi.co.za/blog-legacy-single/delivery-run-2025-what-should-have-been-a-simple-shift-turns-into-a-nightmare) | `Blog` |
-| [thatobabusi.co.za | The Quiet Divide: Navigating The Worlds Of Extroverts And Introverts](https://thatobabusi.co.za/blog-legacy-single/the-quiet-divide-navigating-the-worlds-of-extroverts-and-introverts) | `Blog` |
-| [thatobabusi.co.za | Boundaries](https://thatobabusi.co.za/blog-legacy-single/boundaries) | `Blog` |
-| [thatobabusi.co.za | A Single Voice, Heard Around The World: A Review Of &#039;I Am Malala&#039;](https://thatobabusi.co.za/blog-legacy-single/a-single-voice-heard-around-the-world-a-review-of-i-am-malala) | `Review` |
