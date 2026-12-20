@@ -12,6 +12,7 @@ _Last generated: 2026-12-20_
 
 ## December 2026
 
+- **2026-12-20** — Update experience from 13 to 14 years ([`99f98c3`](https://github.com/thatobabusi/thatobabusi/commit/99f98c3e1209b4e4ad4879ec057b90b52713d32f))
 - **2026-12-20** — Update README.md ([`677b6f8`](https://github.com/thatobabusi/thatobabusi/commit/677b6f84f38f91d1dda2a2064afe0c0c35b2143e))
 
 
