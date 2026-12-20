@@ -313,7 +313,7 @@ I'm actively building software solutions and creating digital experiences that m
 <!-- STATS:START -->
 | Metric | Value |
 |--------|-------|
-| ⭐ Experience | 13+ years systems development across 5 industries |
+| ⭐ Experience | 14+ years systems development across 5 industries |
 | 📦 Public Repos | 21 on GitHub |
 | 👥 GitHub Followers | 22 |
 | 📝 Published Articles | 13 articles on [thatobabusi.co.za](https://thatobabusi.co.za/blog) |
