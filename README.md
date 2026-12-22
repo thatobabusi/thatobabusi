@@ -357,7 +357,7 @@ I'm actively building software solutions and creating digital experiences that m
 | [thatobabusi.co.za | Snowpiercer Review: The Train Never Stops And Neither Does The Drama](https://thatobabusi.co.za/blog-legacy-single/snowpiercer-review-the-train-never-stops-and-neither-does-the-drama) | `Review` |
 | [thatobabusi.co.za | Apex Review: Charlize Theron Reminds Everyone That Going Into The Wilderness Alone Is Already A Bad Idea](https://thatobabusi.co.za/blog-legacy-single/apex-review-charlize-theron-reminds-everyone-that-going-into-the-wilderness-alone-is-already-a-bad-idea) | `Review` |
 | [thatobabusi.co.za | Designated Survivor Review: The Political Thriller That Asks One Terrifying Question](https://thatobabusi.co.za/blog-legacy-single/designated-survivor-review-the-political-thriller-that-asks-one-terrifying-question) | `Review` |
-| [thatobabusi.co.za | The Astronaut (2025): Space Horror, Isolation And The Fear Of Bringing Something Back Home](https://thatobabusi.co.za/blog-legacy-single/the-astronaut-2025-space-horror-isolation-and-the-fear-of-bringing-something-back-home) | `Blog` |
+| [thatobabusi.co.za | A Single Voice, Heard Around The World: A Review Of &#039;I Am Malala&#039;](https://thatobabusi.co.za/blog-legacy-single/a-single-voice-heard-around-the-world-a-review-of-i-am-malala) | `Review` |
 <!-- LATEST-POSTS:END -->
 
 **🔗 Subscribe:** [Blog RSS Feed](https://thatobabusi.co.za/blog)
