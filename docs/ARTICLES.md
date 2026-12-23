@@ -10,10 +10,10 @@ auto-synced daily by the [Docs Automation workflow](../.github/workflows/docs-au
 | [thatobabusi.co.za | Snowpiercer Review: The Train Never Stops And Neither Does The Drama](https://thatobabusi.co.za/blog-legacy-single/snowpiercer-review-the-train-never-stops-and-neither-does-the-drama) | `Review` |
 | [thatobabusi.co.za | Apex Review: Charlize Theron Reminds Everyone That Going Into The Wilderness Alone Is Already A Bad Idea](https://thatobabusi.co.za/blog-legacy-single/apex-review-charlize-theron-reminds-everyone-that-going-into-the-wilderness-alone-is-already-a-bad-idea) | `Review` |
 | [thatobabusi.co.za | Designated Survivor Review: The Political Thriller That Asks One Terrifying Question](https://thatobabusi.co.za/blog-legacy-single/designated-survivor-review-the-political-thriller-that-asks-one-terrifying-question) | `Review` |
+| [thatobabusi.co.za | My Little Candle](https://thatobabusi.co.za/blog-legacy-single/my-little-candle) | `Blog` |
+| [thatobabusi.co.za | The Art Of Taking An L](https://thatobabusi.co.za/blog-legacy-single/the-art-of-taking-an-l) | `Blog` |
+| [thatobabusi.co.za | Troubleshooting The Unknown: A Developer’s Reality](https://thatobabusi.co.za/blog-legacy-single/troubleshooting-the-unknown-a-developers-reality) | `Dev Life` |
+| [thatobabusi.co.za | When The Sea Is Too Rough To Sail, Repair The Nets: A Software Developer&#039;s Perspective](https://thatobabusi.co.za/blog-legacy-single/when-the-sea-is-too-rough-to-sail-repair-the-nets-a-software-developers-perspective) | `Dev Life` |
+| [thatobabusi.co.za | Braai Ettiqutte](https://thatobabusi.co.za/blog-legacy-single/braai-ettiqutte) | `Blog` |
+| [thatobabusi.co.za | The Echo Of A Kite: A Review Of &#039;The Kite Runner&#039;](https://thatobabusi.co.za/blog-legacy-single/the-echo-of-a-kite-a-review-of-the-kite-runner) | `Review` |
 | [thatobabusi.co.za | A Single Voice, Heard Around The World: A Review Of &#039;I Am Malala&#039;](https://thatobabusi.co.za/blog-legacy-single/a-single-voice-heard-around-the-world-a-review-of-i-am-malala) | `Review` |
-| [thatobabusi.co.za | How To Report System Bugs](https://thatobabusi.co.za/blog-legacy-single/how-to-report-system-bugs) | `Blog` |
-| [thatobabusi.co.za | What Are Bugs](https://thatobabusi.co.za/blog-legacy-single/what-are-bugs) | `Blog` |
-| [thatobabusi.co.za | Never Date Anyone That Has More Problems Than You](https://thatobabusi.co.za/blog-legacy-single/never-date-anyone-that-has-more-problems-than-you) | `Blog` |
-| [thatobabusi.co.za | The Gorge (2025): The Movie That Quietly Tricks You Into Thinking It Is One Thing Before Becoming Something Much Bigger](https://thatobabusi.co.za/blog-legacy-single/the-gorge-2025-the-movie-that-quietly-tricks-you-into-thinking-it-is-one-thing-before-becoming-something-much-bigger) | `Review` |
-| [thatobabusi.co.za | Boundaries](https://thatobabusi.co.za/blog-legacy-single/boundaries) | `Blog` |
-| [thatobabusi.co.za | The Astronaut (2025): Space Horror, Isolation And The Fear Of Bringing Something Back Home](https://thatobabusi.co.za/blog-legacy-single/the-astronaut-2025-space-horror-isolation-and-the-fear-of-bringing-something-back-home) | `Blog` |
